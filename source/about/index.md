@@ -73,14 +73,11 @@ categories: about
 
 ## Vulnerability Disclosure
 
+- **[CVE-2026-109079](https://semiconductor.samsung.com/support/quality-support/product-security-updates/cve-2026-109079/)**
+    - Remote code execution in Samsung Magician
+
 - **[CVE-2021-27965](https://nvd.nist.gov/vuln/detail/CVE-2021-27965) (collective work)**
     - Privilege escalation vulnerability in MSI Dragon Center
-
-- **KVE-2020-1585, KVE-2020-1604 (collective work)**
-    - Privilege escalation vulnerabilities (Reported to KISA bug bounty)
-
-- **NBB-1705**
-    - Stored XSS vulnerability in kin.naver.com (Reported to Naver bug bounty)
 
 
 ## Certifications
