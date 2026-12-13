@@ -55,6 +55,13 @@ comments: false
 			.join('/');
 	}
 
+	// "About" is a page rather than a real category, so it lives at /about/
+	// instead of a generated category archive path.
+	function getCategoryHref(categories, index) {
+		if (categories[index].trim().toLowerCase() === 'about') return '/about/';
+		return `/categories/${getCategoryPath(categories, index)}/`;
+	}
+
 	function createBlogCard({ title, url, categories = [], meta, delay }) {
 		const card = document.createElement('article');
 		card.className = 'blog-card glass-surface--refract';
@@ -78,7 +85,7 @@ comments: false
 			categories.forEach((category, index) => {
 				const tag = document.createElement('a');
 				tag.className = 'blog-card-tag';
-				tag.href = `/categories/${getCategoryPath(categories, index)}/`;
+				tag.href = getCategoryHref(categories, index);
 				tag.textContent = category;
 				tag.addEventListener('click', event => event.stopPropagation());
 				tags.appendChild(tag);
